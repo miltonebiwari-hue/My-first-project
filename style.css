@@ -1,27 +1,48 @@
 body {
-    background-color: #eaf4ff;
+    margin: 0;
     font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
     text-align: center;
-    padding: 40px;
 }
 
-h1 {
-    color: #1565c0;
-    font-size: 36px;
+header {
+    background-color: #1565c0;
+    color: white;
+    padding: 40px 20px;
+}
+
+header h1 {
+    color: white;
+}
+
+nav {
+    background-color: #0d47a1;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    display: inline-block;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 30px;
+    max-width: 800px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
 }
 
 h2 {
-    color: #333333;
-}
-
-p {
-    color: #444444;
-    font-size: 18px;
-}
-
-ul {
-    display: inline-block;
-    text-align: left;
+    color: #1565c0;
 }
 
 button {
@@ -35,4 +56,10 @@ button {
 
 button:hover {
     background-color: #0d47a1;
+}
+
+footer {
+    background-color: #0d47a1;
+    color: white;
+    padding: 20px;
 }
